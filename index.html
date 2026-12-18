@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HTML, CSS, JavaScript және GitHub Pages бойынша студенттік портфолио.">
+  <title>Менің IT-портфолиом</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">IT-портфолио</a>
+      <nav aria-label="Басты мәзір">
+        <a href="#about">Мен туралы</a>
+        <a href="#skills">Дағдылар</a>
+        <a href="#projects">Жобалар</a>
+        <a href="#contact">Байланыс</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="eyebrow">Веб-әзірлеу · Студенттік портфолио</p>
+        <h1 id="hero-title">Аты-жөніңіз</h1>
+        <p class="intro">Мен веб-әзірлеуді үйреніп жүрмін. HTML, CSS және JavaScript арқылы сайттар жасап, оларды GitHub Pages көмегімен жариялауды меңгеріп жүрмін.</p>
+        <a class="button button-primary" href="#projects">Жобаларымды көру <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="profile">
+        <section id="about" aria-labelledby="about-title">
+          <h2 id="about-title">Мен туралы</h2>
+          <p>Колледжде IT бағыты бойынша оқимын. Оқу жобаларымда веб-беттің құрылымын жасаймын, оны телефонға бейімдеймін және браузерде тексеремін. Қазір кодтағы өзгерістерді Git арқылы сақтауды және сайтты автоматты жариялауды үйреніп жүрмін.</p>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title">Дағдылар</h2>
+          <ul class="skills">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>GitHub Pages</li><li>GitHub Actions</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Жобаларым</h2>
+        <div class="projects">
+          <article class="project">
+            <img src="images/first-site.png" alt="Алғашқы веб-сайттың көгілдір беті мен «Мені бас!» батырмасы" width="960" height="540" loading="lazy">
+            <div class="project-body">
+              <h3>Менің алғашқы сайтым</h3>
+              <p>HTML және CSS көмегімен жасалған бір беттік сайт. Батырманы басқанда JavaScript құттықтау хабарламасын көрсетеді.</p>
+            </div>
+          </article>
+          <article class="project">
+            <img src="images/deployment.png" alt="Автоматты жариялау сызбасы: main тармағына push, GitHub Actions, GitHub Pages" width="960" height="540" loading="lazy">
+            <div class="project-body">
+              <h3>Сайтты автоматты жариялау</h3>
+              <p>GitHub Actions сценарийі main тармағына өзгеріс жіберілгенде сайт файлдарын жинақтап, GitHub Pages қызметіне жариялайды.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <h2 id="contact-title">Байланыс</h2>
+          <a class="email" href="mailto:student@example.com">student@example.com</a>
+        </div>
+        <div class="contact-action">
+          <button class="button button-secondary" id="copy-email" type="button">Email-ды көшіру</button>
+          <p class="copy-status" id="copy-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container footer">
+    <a href="#home">Жоғарыға <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
